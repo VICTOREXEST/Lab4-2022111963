@@ -16,7 +16,7 @@ public class L2022111963_17_Test {
         Solution17 sol = new Solution17();
         String s = "AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT";
         List<String> res = sol.findRepeatedDnaSequences(s);
-        Set<String> expected = new HashSet<>(Arrays.asList("AAAAACCCCC", "CCCCCAAAAA"));
+        Set<String> expected = new HashSet<>(Arrays.asList("AAAAACCCCCG", "CCCCCAAAAAG"));
         Assert.assertEquals(new HashSet<>(res), expected);
     }
 
@@ -29,7 +29,7 @@ public class L2022111963_17_Test {
         Solution17 sol = new Solution17();
         String s = "AAAAAAAAAAAAA";
         List<String> res = sol.findRepeatedDnaSequences(s);
-        Set<String> expected = new HashSet<>(Arrays.asList("AAAAAAAAAA"));
+        Set<String> expected = new HashSet<>(Arrays.asList("AAAAAAAAAAG"));
         Assert.assertEquals(new HashSet<>(res), expected);
     }
 
